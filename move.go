@@ -7,9 +7,7 @@ import (
 	"path/filepath"
 	"syscall"
 )
-
-func moveEntry(src, dst string) error {
-	if err := os.Rename(src, dst); err == nil {
+ name(src, dst); err == nil {
 		return nil
 	} else {
 		var le *os.LinkError
