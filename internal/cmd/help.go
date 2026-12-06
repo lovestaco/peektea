@@ -1,8 +1,7 @@
 package cmd
 
 import "fmt"
-
-func RunHelp() {
+ Help() {
 	fmt.Println("peektea — Peek First. Open Later. A TUI file browser built with bubble tea")
 	fmt.Println()
 	fmt.Println("Usage:")
