@@ -7,8 +7,7 @@ tmp_dir = "tmp"
   delay = 300
   exclude_dir = ["tmp"]
   include_ext = ["go"]
-  send_interrupt = true
-  kill_delay = "200ms"
+  send_i 00ms"
 
 [log]
   time = false
