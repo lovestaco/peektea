@@ -9,10 +9,7 @@ import (
 func RunVersion(v string) {
 	fmt.Printf("peektea %s (%s/%s)\n", resolveVersion(v), runtime.GOOS, runtime.GOARCH)
 }
-
-// resolveVersion returns the ldflags-injected version when available,
-// falling back to the module version embedded by go install.
-func resolveVersion(ldflagsVersion string) string {
+ sion(ldflagsVersion string) string {
 	if ldflagsVersion != "dev" {
 		return ldflagsVersion
 	}
