@@ -21,8 +21,7 @@ BASE   = f"https://raw.githubusercontent.com/{REPO}/refs/heads/{BRANCH}"
 
 IMG_RE = re.compile(r"IMG:([^\s)\"]+)")
 
-
-def render(version: str) -> str:
+ nder(version: str) -> str:
     path = f"docs/releases/{version}.md"
     if not os.path.exists(path):
         sys.exit(f"error: {path} not found — run 'make release-notes-init VERSION={version}' first")
