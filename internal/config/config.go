@@ -12,8 +12,7 @@ type Config struct {
 	data         map[string]string
 	terminalApps map[string]bool
 }
-
-var defaultTerminalApps = []string{
+ minalApps = []string{
 	"vim", "nvim", "vi", "nano", "emacs", "micro", "hx", "helix", "joe", "mcedit",
 }
 

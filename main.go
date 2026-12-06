@@ -8,9 +8,7 @@ import (
 	"path/filepath"
 	"sort"
 	"strings"
-
-	"github.com/atotto/clipboard"
-	"github.com/charmbracelet/bubbles/textinput"
+ celet/bubbles/textinput"
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/lipgloss"
 

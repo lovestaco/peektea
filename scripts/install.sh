@@ -23,9 +23,7 @@ esac
 # resolve latest version (e.g. v0.2.1)
 VERSION=$(curl -fsSL "https://api.github.com/repos/$REPO/releases/latest" \
     | grep '"tag_name"' | head -1 | cut -d'"' -f4)
-
-if [ -z "$VERSION" ]; then
-    echo "error: could not determine latest version (check your internet connection)"
+ rmine latest version (check your internet connection)"
     exit 1
 fi
 

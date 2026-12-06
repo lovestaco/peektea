@@ -5,9 +5,7 @@ import (
 	"os/exec"
 	"strings"
 )
-
-// IsWSL reports whether we're running inside Windows Subsystem for Linux.
-func IsWSL() bool {
+ WSL() bool {
 	if os.Getenv("WSL_DISTRO_NAME") != "" {
 		return true
 	}

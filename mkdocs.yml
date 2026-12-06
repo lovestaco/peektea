@@ -10,11 +10,7 @@ exclude_docs: |
 
 hooks:
   - scripts/rewrite_release_images.py
-
-theme:
-  name: material
-  custom_dir: docs/overrides
-  favicon: media/favicon.svg
+ icon.svg
   logo: media/icon-96x96.png
   palette:
     - media: "(prefers-color-scheme: light)"
